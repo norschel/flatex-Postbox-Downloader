@@ -20,10 +20,10 @@ von flatex vergebenen Namen.
 Tampermonkey muss bereits installiert sein. Anschließend genügt ein Klick auf den
 folgenden Link – Tampermonkey öffnet automatisch den Installationsdialog:
 
-[Install with Tampermonkey](https://raw.githubusercontent.com/norschel/FlatexDeDownloader/main/flatex_postbox_downloader.user.js)
+[Install with Tampermonkey](https://github.com/norschel/flatex-Postbox-Downloader/raw/refs/heads/main/flatex_postbox_downloader.user.js)
 
 Direktlink:
-<https://raw.githubusercontent.com/norschel/FlatexDeDownloader/main/flatex_postbox_downloader.user.js>
+<https://github.com/norschel/flatex-Postbox-Downloader/raw/refs/heads/main/flatex_postbox_downloader.user.js>
 
 **Automatische Updates:** Das Script enthält `@updateURL`/`@downloadURL`, die auf
 dieses GitHub-Repository zeigen. Tampermonkey prüft daher selbständig, ob auf `main`
