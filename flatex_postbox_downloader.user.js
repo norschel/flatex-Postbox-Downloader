@@ -7,6 +7,7 @@
 // @homepageURL  https://github.com/norschel/flatex-Postbox-Downloader/
 // @supportURL   https://github.com/norschel/flatex-Postbox-Downloader/issues
 // @match        https://konto.flatex.de/next-desktop/*
+// @match        https://konto.flatex.at/next-desktop.at/*
 // @run-at       document-end
 // @grant        GM_notification
 // @grant        unsafeWindow
